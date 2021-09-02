@@ -1,7 +1,11 @@
 ## Topic Definition
 
-This topic involves me installing and configuring a scoring system for NECCDC using a tool called [Scorestack](https://docs.scorestack.io/). 
+This capstone will be focused on me the installation and configuration of the scoring system for NECCDC with a tool called [Scorestack](https://docs.scorestack.io/). The purpose of this scoring system is to do checks on a multitude of different services to determine whether or not teams get points. It will also involve the creation/modification of several different checks for the different services depending on what the stakeholder wishes.
 
 ## Overview
 
+I've always wanted to compete in NECCDC, but have never had the chance to. When my stakeholder reached out to me about this project I thought it was a great alternative to competing in the tournament. Helping to contribute to the competition by building the scoring system is something that is of great interest to me for this reason. I have also had experience building Elastic Stack's in the past, so this will be a great extension of that previous knowledge. This topic matters because it is integral to the competition's success. Without a scoring system, competition organizers will have no way of knowing how each team is doing, and will never be able to declare a winner. The scoring system is an important part of this competition and I am excited to be a part of it.
+
 ## Description
+
+For this project I plan on installing and configuring the scoring system for the NECCDC competition. I will be installing and configuring this system using a scoring framework called Scorestack. Scorestack is essentially a variation of the Elastic Stack that does checks on services to determine whether or not teams receive points. These checks can be modified to make "successes" more or less rigorous. I will also be creating custom checks for different services as well as modifying existing ones to comply with competition standards. As well as setting up the scoring system, I may be assisting with deploying critical infrastructure, depending on my stakeholder's wishes. I will be meeting with my stakeholder shortly to determine the exact deliverables for this and will update this page afterwards for accuracy purposes.
