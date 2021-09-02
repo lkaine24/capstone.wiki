@@ -1,1 +1,13 @@
-Welcome to the capstone wiki!
+## About Me
+
+[LinkedIn](https://www.linkedin.com/in/lucaskaine/)
+
+[Email](lkaine24@gmail.com)
+
+## Capstone Design (CCC 410)
+
+### Capstone Topic Ideas
+
+- [[NECCDC Scoring System]]
+
+- [[SEC335 Target Developer]]
