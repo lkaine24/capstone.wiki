@@ -1,4 +1,4 @@
-# Lucas Kaine's Capstone Wiki
+# Capstone Design (CCC 410)
 
 ## About Me
 
