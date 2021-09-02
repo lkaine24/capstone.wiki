@@ -10,6 +10,6 @@
 
 ### Capstone Topic Ideas
 
-- NECCDC Scoring System
+- [[NECCDC Scoring System]]
 
-- SEC335 Target Developer
+- [[SEC335 Target Developer]]
