@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
 
-[Email](lkaine24@gmail.com)
+[Email](mailto:lkaine24@gmail.com)
 
 ## Capstone Design (CCC 410)
 
