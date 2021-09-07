@@ -8,3 +8,5 @@
 | | Guidance on how to utilize NAS' |
 | [4](references#4) | [van Vugt, Sander. Bash Scripting. 1st edition, Pearson, 2016](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=14&sid=990d0ecf-1a53-4d13-8667-f01b09f93cc7%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1870800&db=cat08107a)
 | | Great resource for scripting in Bash. Will be helpful for automation.
+| [5](references#5) | [Buelta, Jaime. Python Automation Cookbook. 1st edition, Packt Publishing, 2018](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=18&sid=990d0ecf-1a53-4d13-8667-f01b09f93cc7%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1912643&db=cat08107a)
+| | Great resource for scripting in Python. Will be helpful for automation.
