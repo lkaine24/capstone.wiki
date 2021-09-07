@@ -13,3 +13,7 @@
 - [[NECCDC Scoring System]]
 
 - [[SEC335 Target Developer]]
+
+### NECCDC Scoring System Decomposition
+
+- [[Decomposition]]
