@@ -4,7 +4,7 @@
 |  | This is a helpful guide to get familiar with Ansible |
 | [2](references#2) | [Gupta, Yuvraj, and Ravi Gupta. Mastering Elastic Stack. Electronic Resource. 1st edition, Packt Publishing, 2017.](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=7&sid=990d0ecf-1a53-4d13-8667-f01b09f93cc7%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1893434&db=cat08107a).
 | |  This book is great for helping with any Elastic Stack issues that I may run into. |
-| [3](references#3) | GNS3 Security, GNS3 documentation. (n.d.). Retrieved August 28, 2020, from https://mother.github.io/docs/using-gns3/administration/gns3-securityf. 
-| | GNS3 Documentation on security issues and mitigation measures for GNS3 |
+| [3](references#3) | [PRESTON, W. Using SANs and NAS. 1st edition, O’Reilly Media, Inc., 2002.](https://eds-a-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=9&sid=990d0ecf-1a53-4d13-8667-f01b09f93cc7%40sdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1924688&db=cat08107a).
+| | Guidance on how to utilize NAS' |
 | [4](references#4) | 
 | |
