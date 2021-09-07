@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/54637271/132400713-788d78ed-08a6-4dfc-bd69-be8b2d03416e.png)
+![NECCDC](https://user-images.githubusercontent.com/54637271/132401385-0e514859-00ee-412d-90fd-d01026bcdd37.jpg)
 
 # NECCDC Scoring System
 
@@ -75,9 +75,9 @@ We will be responsible for creating the blue team environment. The environments 
 * Firewalls
 
 	Will have to set up firewalls for each team
-* AD domain services
+* Domain services
 
-	Will have to set up AD for each team
+	Will have to set up domain services for each team
 * Web Servers
 
 	Will have to set up web servers for each team
