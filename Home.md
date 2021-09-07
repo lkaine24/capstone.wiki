@@ -16,4 +16,4 @@
 
 ### NECCDC Scoring System Decomposition
 
-- [[Decomposition]]
+- [[NECCDC Scoring System Decomposition]]
