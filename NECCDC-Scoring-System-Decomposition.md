@@ -1,5 +1,7 @@
 ![NECCDC](https://user-images.githubusercontent.com/54637271/132401385-0e514859-00ee-412d-90fd-d01026bcdd37.jpg)
 
+This was created with MindMap. This map can be found at [NECCDC MindMap](https://drive.mindmup.com/map/1p0eavVKpCCk9ggjJI5Mtb26BZz9JutFu)
+
 # NECCDC Scoring System
 
 Install, deploy, and configure the NECCDC Scoring System. This will be my focus for this Capstone while Jordan's will be the other critical infrastructure.
