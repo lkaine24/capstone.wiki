@@ -18,6 +18,10 @@
 
 - [[NECCDC Scoring System Decomposition]]
 
+### Milestones
+
+- [[Design Project 1 Complete]]
+
 ### Capstone Reference Page
 
 - [[References]]
