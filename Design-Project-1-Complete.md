@@ -19,4 +19,4 @@ In this design project I will be creating a script that automatically deploys sc
 
 ## Demonstration
 
-[[Work-in-progress]]
+[Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=38d47767-8b4e-4258-b682-adac01735d41)
