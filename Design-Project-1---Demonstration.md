@@ -19,6 +19,8 @@ In this design project I will be creating a script that automatically deploys sc
 
 The project board for this Capstone project is located on a private repository.
 
+[Design Project 1 Kanban Board](https://github.com/lkaine24/capstone/projects/1)
+
 ## Design Project 1 Documentation Pages
 
 [[Documentation Pages]]
