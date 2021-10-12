@@ -21,7 +21,7 @@ The project board for this Capstone project is located on a private repository.
 
 ## Design Project 1 Documentation Pages
 
-[Documentation Pages]
+[[Documentation Pages]]
 
 ## Demonstration
 
