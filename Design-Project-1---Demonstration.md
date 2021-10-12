@@ -13,7 +13,11 @@ In this design project I will be creating a script that automatically deploys sc
 
 ## References
 
+[Reference Page](https://github.com/lkaine24/capstone/wiki/References)
+
 ## Github Project Board
+
+The project board for this Capstone project is located on a private repository.
 
 ## Demonstration
 
