@@ -24,6 +24,8 @@
 
 - [[Design Project 1 - Demonstration]]
 
+- [[Design Project 2]]
+
 ### Capstone Reference Page
 
 - [[References]]
