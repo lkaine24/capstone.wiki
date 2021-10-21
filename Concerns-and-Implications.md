@@ -19,4 +19,5 @@ The mitigation for this health and safety constraint is to simply follow the gui
 These two sources talk about the COVID guidelines for both the state of Vermont and Champlain College. The sources will be valuable in guiding us as we create health guidelines for students attending this competition. Another source that we could look at for this concern is the CDC. I will research the CDC’s guidelines as we get closer to the competition.
 
 Champlain College. “Champlain College Community Health Pledge.” The View, 20 Aug. 2021, https://view.champlain.edu/champlain-college-community-health-pledge-4/. 
+
 Vermont Agency of Education. “Instructional Operations for Fall 2021 - Agency of Education.” Instructional Operations for Fall 2021, 28 May 2021, https://education.vermont.gov/sites/aoe/files/documents/edu-instructional-operations-for-fall-2021.pdf. 
