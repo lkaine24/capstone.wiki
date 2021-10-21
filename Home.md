@@ -8,6 +8,8 @@
 
 ## Capstone Design (CCC 410)
 
+- [[Concerns and Implications]]
+
 ### Capstone Topic Ideas
 
 - [[NECCDC Scoring System]]
