@@ -1,6 +1,6 @@
 # Project 2
 
-## Milestone Description
+## Deliverable Statement
 
 In this design project I will be mainly working on creating custom checks with Scorestack. This will include furthering my knowledge of check definitions and attributes. I will also have to figure out how overrides work in every case. Finally, I will work on figuring out how to create checks for DNS and how to make API calls with checks.
 
