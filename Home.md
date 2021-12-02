@@ -35,5 +35,3 @@
 ### Miscellaneous
 
 - [[Background and History]]
-
-- [[Abstract, Problem, and Purpose]]
