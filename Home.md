@@ -31,3 +31,9 @@
 ### Capstone Reference Page
 
 - [[References]]
+
+### Miscellaneous
+
+- [[Background and History]]
+
+- [[Abstract, Problem, and Purpose]]
