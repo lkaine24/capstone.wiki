@@ -17,3 +17,6 @@
 - **Background:** Automation is an important part of any System or Network engineer's job. It is especially important in Cybersecurity competitions because for every team participating, an identical network must be produced for each of them. Doing this manually would take a large amount of time. There are many tools that aid with automation, but the main tools we will be using for this competition are FOG and Ansible. I was unable to find FOG's creation date, but the most recent version of the tool, v1.5.9 was released on September 13th, 2020. Ansible was created on February 20th, 2012 and the most recent version, v4.6.0 was released on September 21st, 2021.
 
 - **Current State of the Topic:** There are automation tools being updated and developed every day. Some other notable automation tools include Puppet Enterprise, Chef, and Terraform. However, Ansible and FOG will be used for this competition.
+
+## Sources
+
