@@ -8,4 +8,12 @@
 
 ### Scoring systems
 
+- **Background:**
+
+- **Current State of the Topic:**
+
 ### Automation
+
+- **Background:**
+
+- **Current State of the Topic:**
