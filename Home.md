@@ -28,9 +28,13 @@
 
 - [[Design Project 2]]
 
-### Capstone Reference Page
+### Capstone References
 
 - [[References]]
+
+### Capstone Reflections
+
+- [[Reflections]]
 
 ### Miscellaneous
 
