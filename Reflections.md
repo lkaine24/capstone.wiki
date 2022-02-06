@@ -1,4 +1,4 @@
-1/29/2022
+## 1/29/2022
 
 **Summary of accomplishments, tasks worked on, tasks completed**
 
@@ -27,3 +27,21 @@ I learned how to build dynamicbeat from source using "make"
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 The next week of work will be mainly deciding if Scorestack is a viable option for regionals. I was disappointed that it didn't function the way I wanted it to during the competition. If it isn't fixed relatively quickly, I will revert back to the scoring system version that worked last for a previous competition.
+
+## 2/6/2022 - Week 03
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+This week was relatively light because this was "break week" after qualifiers. The main thing that Jordan and I accomplished was inventorying all of the hardware that was sent in for regionals. We searched through 11 boxes total, team 1-10 and the spare box. All of this information was recorded on a google sheet that was shared with Black Team.
+
+**Issues encountered and how you addressed them**
+
+I didn't run into any issues this week.
+
+**Skills acquired or strengthened and lessons learned**
+
+I have taken inventory before, so this was nothing new to me. 
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+Next week I will really start diving into the scoring system and getting something functional before regionals. Either figuring out why scorestack was failing under load or finding a new scoring system will be my focus.
