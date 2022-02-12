@@ -45,3 +45,29 @@ I have taken inventory before, so this was nothing new to me.
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 Next week I will really start diving into the scoring system and getting something functional before regionals. Either figuring out why scorestack was failing under load or finding a new scoring system will be my focus.
+
+## 2/6/2022 Week 04
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- Light research on other scoring engines
+- More troubleshooting to determine what went wrong during quals
+- Met with Joe G to talk about these issues, got some ansible from him for multi-node Scorestack
+- Discovered probable reason why Scorestack failed, lack of resources allocated to Elasticsearch
+- Started to go through and modify said ansible
+
+**Issues encountered and how you addressed them**
+
+- No issues this week
+
+**Skills acquired or strengthened and lessons learned**
+
+- Learned to never run Scorestack on a single node in production
+
+- Starting to brush up on ansible for deploying a multi node scorestack
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- Need to reference my documentation for deploying ESXI on a supermicro server. Then deploy it for Devin
+
+- Need to get working ansible script by the end of the week
