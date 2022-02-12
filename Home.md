@@ -28,6 +28,10 @@
 
 - [[Design Project 2]]
 
+### Sprints
+
+[[Sprint 1]]
+
 ### Capstone References
 
 - [[References]]
