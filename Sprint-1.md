@@ -14,6 +14,9 @@ The purpose of this sprint is either to boot up a last "known good" version of S
 [Project Board](https://github.com/lkaine24/capstone/projects/3)
 
 ## Documentation
+
 [[Inventory Documentation]]
 
 ## Project Write-Up
+
+[[Sprint 1 Outcomes]]
