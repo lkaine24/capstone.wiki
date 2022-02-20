@@ -71,3 +71,29 @@ Next week I will really start diving into the scoring system and getting somethi
 - Need to reference my documentation for deploying ESXI on a supermicro server. Then deploy it for Devin
 
 - Need to get working ansible script by the end of the week
+
+## 2/20/2022 Week 05
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- Cleansed ansibile for multi-node Scorestack
+- Used said ansible to deploy multi-node Scorestack locally
+- Deployed (OS) for 22 servers
+
+**Issues encountered and how you addressed them**
+
+- Running through all that Ansible was very time consuming, I had to run through the playbook line by line removing any outdated commands. I also had to remove outdated files and make decisions based on what I thought would be the best architecture for Scorestack.
+
+- What took even more time was deploying (OS) across 22 servers. I never created a kickstart file before and that was a bit of a challenge. I had to change root's password, deploy a SSH public key for a particular user, install it on the first disk, and enable DHCP all from the kickstart script. So when I started this out, half my time was spent troubleshooting that script instead of actually installing this OS. When I actually got to that, it took hours to install this across every server. How did I address this problem? I turned on music and worked until it was done XD
+
+**Skills acquired or strengthened and lessons learned**
+
+- Learned how to create a kickstart file and about its purpose.
+
+- Brushed up on ansible
+
+- Next time I have to install an OS tens of times, I think I'm definitely going to automate it.
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- If infra is networked so that I can reach it without going onto campus, this next sprint will be much easier.
