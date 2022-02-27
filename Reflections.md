@@ -97,3 +97,25 @@ Next week I will really start diving into the scoring system and getting somethi
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - If infra is networked so that I can reach it without going onto campus, this next sprint will be much easier.
+
+## 2/27/2022 Week 06
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- Configured and networked every node required for Scorestack on black team infrastructure
+- Deployed Scorestack on black team infrastructure
+- Hauled some desktops to Skiff with Devin
+- Helped Jordan record MAC addresses for every blue team machine
+
+**Issues encountered and how you addressed them**
+
+- Cloning on ESXi isn't a thing, so I tried to copy a VM's folder in ESXi for each node I needed. However, I think that each VM was sharing the same virtual disk so I ran out of space. To get around this I just exported an OVA and deployed each node from that. 
+
+**Skills acquired or strengthened and lessons learned**
+
+- Learned more about ESXi cloning methodology
+- Also learned that exporting an OVA is much easier than copying folders in the datastore browser (which takes forever)
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- I think I will be focusing on creating checks this next coming week for the competition
