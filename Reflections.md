@@ -120,7 +120,7 @@ Next week I will really start diving into the scoring system and getting somethi
 
 - I think I will be focusing on creating checks this next coming week for the competition
 
-## 2/27/2022 Week 07
+## 3/6/2022 Week 07
 
 **Summary of accomplishments, tasks worked on, tasks completed**
 
