@@ -20,3 +20,5 @@
 | | This is a book describing the use of Git. I will be using Git quite frequently during this project to update my scripts, so this will be helpful for that purpose.
 | [10](references#10) | [Anagnostopoulos, Achilleas. Hands-On Software Engineering with Golang. 1st edition, Packt Publishing, 2020](https://eds-b-ebscohost-com.cobalt.champlain.edu/eds/detail/detail?vid=11&sid=35b08a7d-9c20-4289-9317-790d6422e4d2%40pdc-v-sessmgr02&bdata=JnNpdGU9ZWRzLWxpdmUmc2NvcGU9c2l0ZQ%3d%3d#AN=cclc.b1994904&db=cat08107a)
 | | This book will aid me in using Golang to fill dynamic variables in checks for Scorestack.
+| [11](references#11) | [Fontana, Lorenzo. “Self Signed Certificate with Custom Root Ca.” Github, https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309. ](https://gist.github.com/fntlnz/cf14feb5a46b2eda428e000157447309)
+| | This website helped me with creating certificates for Scorestack
