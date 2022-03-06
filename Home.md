@@ -34,6 +34,8 @@
 
 [[Sprint 2]]
 
+[[Sprint 2 Outcomes]]
+
 ### Capstone References
 
 - [[References]]
