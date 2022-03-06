@@ -119,3 +119,27 @@ Next week I will really start diving into the scoring system and getting somethi
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - I think I will be focusing on creating checks this next coming week for the competition
+
+## 2/27/2022 Week 07
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- Created several checks
+
+- Created certificates for Scorestack infrastructure after they expired last week
+
+- Tested power supplies, power cords, and power strips for each blue team, recorded functionality on google sheets shared with team
+
+**Issues encountered and how you addressed them**
+
+- Ran into issues with one SSH check, changing sshd config helped fix the issue
+
+- Ran into issues creating certificates with openssl. Research helped with this, eventually got it figured out
+
+**Skills acquired or strengthened and lessons learned**
+
+- Gained skills with PKI
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- Need blue team infra online so I can start testing these checks in full
