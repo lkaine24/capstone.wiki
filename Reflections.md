@@ -163,3 +163,22 @@ Next week I will really start diving into the scoring system and getting somethi
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - Need to ramp up work on documentation, I want to get all checks documented this week if possible. I'll have to figure out how to sanitize them so that they don't contain any information about the competition environment, user accounts, user passwords, etc
+
+## 3/27/2022 Week 10
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- Documented all checks
+- Documented how to deploy multi-node Scorestack
+
+**Issues encountered and how you addressed them**
+
+- No issues were encountered this week
+
+**Skills acquired or strengthened and lessons learned**
+
+- No skill was acquired or strengthened this week
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- Need to clean up and work on finishing with Documentation
