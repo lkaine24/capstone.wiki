@@ -182,3 +182,21 @@ Next week I will really start diving into the scoring system and getting somethi
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - Need to clean up and work on finishing with Documentation
+
+## 4/13/2022 Week 11
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+- This was a slow week, so I didn't get much more documentation done. There isn't too much left, but I'll add what's needed next week as well as make it look a bit more readable. 
+
+**Issues encountered and how you addressed them**
+
+- No issues were encountered this week
+
+**Skills acquired or strengthened and lessons learned**
+
+- No skill was acquired or strengthened this week
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- I'm pretty close to finishing my documentation so I will spend some time making it look nicer. Maybe I'll throw some comments on my old scripts that we used to automate certain services.
