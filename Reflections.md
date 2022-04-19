@@ -200,3 +200,26 @@ Next week I will really start diving into the scoring system and getting somethi
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - I'm pretty close to finishing my documentation so I will spend some time making it look nicer. Maybe I'll throw some comments on my old scripts that we used to automate certain services.
+
+## 4/19/2022 Week 12
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+Added the following to documentation:
+
+- Preventing teams from seeing full scoreboard
+- Making changes to checks during the competition
+- Adding checks during the competition
+- Risks involved with adding/changing checks during the competition
+
+**Issues encountered and how you addressed them**
+
+- No issues were encountered this week
+
+**Skills acquired or strengthened and lessons learned**
+
+- Documentation skills
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- Soon it will be time to start working on the final presentation, as documentation is pretty much wrapped up. The only other thing I can see adding is my script to automatically add users to Kibana, but I will have to pull that off of the black team hypervisor so I'll have to ask around to see if it still exists. If not I can write it again
