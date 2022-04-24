@@ -223,3 +223,21 @@ Added the following to documentation:
 **Thoughts/ideas that may impact the next week of work on your Capstone**
 
 - Soon it will be time to start working on the final presentation, as documentation is pretty much wrapped up. The only other thing I can see adding is my script to automatically add users to Kibana, but I will have to pull that off of the black team hypervisor so I'll have to ask around to see if it still exists. If not I can write it again
+
+## 4/24/2022 Week 13
+
+**Summary of accomplishments, tasks worked on, tasks completed**
+
+Created demo environment, will be showing off during the presentation
+
+**Issues encountered and how you addressed them**
+
+- No issues were encountered this week
+
+**Skills acquired or strengthened and lessons learned**
+
+- No skills were acquired or strengthened this week
+
+**Thoughts/ideas that may impact the next week of work on your Capstone**
+
+- Have to ramp up work on presentation
