@@ -1,3 +1,9 @@
+**About Me**
+
+[LinkedIn](https://www.linkedin.com/in/lucaskaine/)
+
+[Email](lkaine24@gmail.com)
+
 **Concerns and Implications**
 
 [Concerns and Implications](https://github.com/lkaine24/capstone/wiki/Concerns-and-Implications)
