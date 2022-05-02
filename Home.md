@@ -38,6 +38,8 @@ All documentation links are hosted on NECCDC 2022's GitHub Repository and are pr
 
 - [SSH Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/SSH.md)
 
+# Wiki Navigation Links
+
 ### About Me
 
 - [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
