@@ -22,6 +22,12 @@
 
 [Deployment Script](https://github.com/lkaine24/capstone/blob/main/deploy.sh)
 
+**References and Reflections**
+
+[References](https://github.com/lkaine24/capstone/wiki/References)
+
+[Reflections](https://github.com/lkaine24/capstone/wiki/Reflections)
+
 **Miscellaneous**
 
 [Implementation](https://github.com/lkaine24/capstone/wiki/Implementation-Table)
