@@ -20,9 +20,9 @@ While there were some issues with Scorestack during Qualifiers, such as check ti
 
 ### About Me
 
-[LinkedIn](https://www.linkedin.com/in/lucaskaine/)
+- [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
 
-[Email](mailto:lkaine24@gmail.com)
+- [Email](mailto:lkaine24@gmail.com)
 
 ### Capstone Design (CCC 410)
 
@@ -48,11 +48,11 @@ While there were some issues with Scorestack during Qualifiers, such as check ti
 
 ### Sprints
 
-[[Sprint 1]]
+- [[Sprint 1]]
 
-[[Sprint 2]]
+- [[Sprint 2]]
 
-[[Sprint 2 Outcomes]]
+- [[Sprint 2 Outcomes]]
 
 ### Capstone References
 
