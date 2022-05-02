@@ -1,5 +1,23 @@
 # Capstone Sidebar
 
+**Scorestack Documentation**
+
+### Landing Page
+
+- [Scorestack Landing Page](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/tree/main/Regionals/docs/scorestack)
+
+### General
+
+- [Multi-Node Scorestack Deployment Instructions](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/deploy_instructions.md)
+- [Scorestack Infrastructure Overview](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/infrastructure.md)
+
+### Check Documentation
+- [DNS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/DNS.md)
+- [HTTP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTP.md)
+- [HTTPS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTPS.md)
+- [ICMP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/ICMP.md)
+- [SSH Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/SSH.md)
+
 **About Me**
 
 [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
