@@ -1,6 +1,6 @@
 # Capstone Sidebar
 
-**Scorestack Documentation**
+## Scorestack Documentation
 
 ### Landing Page
 
@@ -17,6 +17,8 @@
 - [HTTPS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTPS.md)
 - [ICMP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/ICMP.md)
 - [SSH Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/SSH.md)
+
+## Wiki Links
 
 **About Me**
 
