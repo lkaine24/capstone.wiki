@@ -22,9 +22,16 @@ While there were some issues with Scorestack during Qualifiers, such as check ti
 
 All documentation links are hosted on NECCDC 2022's GitHub Repository and are private. If you wish to view these documents you will have to be added by the admins of that repository.
 
+### Landing Page
+
 - [Scorestack Landing Page](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/tree/main/Regionals/docs/scorestack)
+
+### General
+
 - [Multi-Node Scorestack Deployment Instructions](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/deploy_instructions.md)
 - [Scorestack Infrastructure Overview](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/infrastructure.md)
+
+### Check Documentation
 - [DNS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/DNS.md)
 - [HTTP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTP.md)
 - [HTTPS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTPS.md)
