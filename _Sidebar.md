@@ -1,4 +1,10 @@
+**Concerns and Implications**
+
 [Concerns and Implications](https://github.com/lkaine24/capstone/wiki/Concerns-and-Implications)
+
+**Scorestack Decomposition**
+
+[Scorestack Decomposition](https://github.com/lkaine24/capstone/wiki/NECCDC-Scoring-System-Decomposition)
 
 **Project Board / Sprints**
 
