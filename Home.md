@@ -16,7 +16,27 @@ My partner, Jordan Kimball, and I worked on the Black Team for both qualifiers a
 
 While there were some issues with Scorestack during Qualifiers, such as check timeouts and overall instability, Regionals was a success. This was due to the change in approach to how Scorestack was deployed. During qualifiers, I deployed a single-node Scorestack that simply did not have enough resources to handle the load being thrown at it. This was mostly due to I/O and RAM constraints. For regionals, I moved to deploy a multi-node Scorestack through ansible. This consisted of 4 Elasticsearch nodes (1 for load balancing and 3 for data replication), 1 Kibana node where teams could view their check statuses, and 1 dedicated Dynamicbeat node that handled the actual service scoring. This worked very well and even with 250 checks running every 60 seconds, the most checks in NECCDC history, Scorestack had a 99.93% uptime. To put that into perspective, there were a total of 18000 checks over ~48 hours with only 18 failed checks. Overall this was a fantastic experience that boosted my skills in troubleshooting, scripting in several languages, and teamwork.
 
-# Links
+# Documentation Links
+
+**DISCLAIMER**
+
+All documentation links are hosted on NECCDC 2022's GitHub Repository and is private. If you wish to view this document you will have to be added by the admins of that repository.
+
+[Scorestack Landing Page](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/tree/main/Regionals/docs/scorestack)
+
+[Multi-Node Scorestack Deployment Instructions](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/deploy_instructions.md)
+
+[Scorestack Infrastructure Overview](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/infrastructure.md)
+
+[DNS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/DNS.md)
+
+[HTTP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTP.md)
+
+[HTTPS Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/HTTPS.md)
+
+[ICMP Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/ICMP.md)
+
+[SSH Checks](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/blob/main/Regionals/docs/scorestack/check_documentation/SSH.md)
 
 ### About Me
 
