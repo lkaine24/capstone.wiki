@@ -1,12 +1,18 @@
 # Lucas Kaine's Capstone Wiki
 
-## About Me
+## Introduction
+
+## Objectives
+
+## Outcome summary
+
+### About Me
 
 [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
 
 [Email](mailto:lkaine24@gmail.com)
 
-## Capstone Design (CCC 410)
+### Capstone Design (CCC 410)
 
 - [[Concerns and Implications]]
 
