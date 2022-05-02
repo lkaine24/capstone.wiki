@@ -6,6 +6,16 @@
 
 [Capstone Semester 2](https://github.com/lkaine24/capstone/projects/3)
 
+**Milestones**
+
+[Milestone 1](https://github.com/lkaine24/capstone/wiki/Design-Project-1-Complete)
+
+[Milestone 2](https://github.com/lkaine24/capstone/wiki/Design-Project-2)
+
+**Scorestack Single Node Deployment Script**
+
+[Deployment Script](https://github.com/lkaine24/capstone/blob/main/deploy.sh)
+
 **Miscellaneous**
 
 [Implementation](https://github.com/lkaine24/capstone/wiki/Implementation-Table)
