@@ -2,6 +2,10 @@
 
 ## Scorestack Documentation
 
+DISCLAIMER
+
+All documentation links are hosted on NECCDC 2022's GitHub Repository and are private. If you wish to view these documents you will have to be added by the admins of that repository.
+
 ### Landing Page
 
 - [Scorestack Landing Page](https://github.com/NE-Collegiate-Cyber-Defense-League/neccdc-2022/tree/main/Regionals/docs/scorestack)
