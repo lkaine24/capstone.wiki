@@ -36,7 +36,6 @@ All documentation links are hosted on NECCDC 2022's GitHub Repository and are pr
 ### About Me
 
 - [LinkedIn](https://www.linkedin.com/in/lucaskaine/)
-
 - [Email](mailto:lkaine24@gmail.com)
 
 ### Capstone Design (CCC 410)
@@ -46,7 +45,6 @@ All documentation links are hosted on NECCDC 2022's GitHub Repository and are pr
 ### Capstone Topic Ideas
 
 - [[NECCDC Scoring System]]
-
 - [[SEC335 Target Developer]]
 
 ### NECCDC Scoring System Decomposition
@@ -56,17 +54,13 @@ All documentation links are hosted on NECCDC 2022's GitHub Repository and are pr
 ### Milestones
 
 - [[Design Project 1 Complete]]
-
 - [[Design Project 1 - Demonstration]]
-
 - [[Design Project 2]]
 
 ### Sprints
 
 - [[Sprint 1]]
-
 - [[Sprint 2]]
-
 - [[Sprint 2 Outcomes]]
 
 ### Capstone References
@@ -80,5 +74,4 @@ All documentation links are hosted on NECCDC 2022's GitHub Repository and are pr
 ### Miscellaneous
 
 - [[Implementation Table]]
-
 - [[Background and History]]
